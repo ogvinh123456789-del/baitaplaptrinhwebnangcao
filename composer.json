@@ -1,0 +1,17 @@
+{
+  "name": "edu/lms-oop-sqlite",
+  "description": "Hệ thống quản lý đào tạo trực tuyến - PHP OOP MVC + Repository + Service + SQLite (5 Labs)",
+  "type": "project",
+  "require": {
+    "php": ">=8.1",
+    "ext-pdo": "*",
+    "ext-pdo_sqlite": "*",
+    "ext-json": "*",
+    "ext-mbstring": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    }
+  }
+}

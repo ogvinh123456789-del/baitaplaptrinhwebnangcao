@@ -1,0 +1,9 @@
+/vendor/
+/.env
+/storage/logs/*.log
+/storage/backups/*.sqlite
+/storage/backups/*.sql
+/storage/database/*.sqlite-wal
+/storage/database/*.sqlite-shm
+/storage/database/*.sqlite-journal
+.DS_Store
